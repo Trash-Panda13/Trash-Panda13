@@ -1,4 +1,13 @@
-## Hi there 👋
+## Haii :D
+
+I am an aspiring game dev. I am currently learning software engineering as a first year for the hopes of getting some more skills.   
+  
+I’ve mainly only have coded in C#. I want to learn Java which I will do in my second year of software engineering.   
+  
+Projects I am currently working on is:  
+Games  
+Cube in Space (Paused)  
+PotionCraft (WIP)  
 
 <!--
 **Trash-Panda13/Trash-Panda13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
